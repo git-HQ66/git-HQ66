@@ -10,7 +10,7 @@ I’m interested in how robots respond when the world changes mid-task. What sho
 
 ### Indoor drone navigation under wind disturbances
 
-**Team captain · 自由之翼 · National First Prize, RAICOM 2026**
+**Team captain · National First Prize, RAICOM 2026**
 
 I led our team in an indoor flight challenge with obstacles and wind disturbances. Our drone had to navigate a sequence of waypoints, bringing perception, path planning and flight control together on a single platform.
 
