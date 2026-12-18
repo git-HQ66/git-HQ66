@@ -1,4 +1,4 @@
-# Huaqi Lai
+# Archie Lai
 
 Electrical Engineering and Automation undergraduate · Robotics & 3D perception
 
